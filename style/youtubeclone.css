@@ -1,0 +1,76 @@
+.video-stats {
+    width: 100%;
+}
+
+.video-title {
+    width: 250px;
+    display: inline;
+    line-height: 22px;
+}
+
+.video-author {
+    margin: 3px;
+    color: gray;
+    font-size: 12px;
+    padding-top: 13px;
+}
+
+.video-views {
+    margin: 3px;
+    color: gray;
+    font-size: 14px;
+}
+
+.profile-pic {
+    width: 40px;
+    border-radius: 50px;
+    
+    
+}
+
+.video-preview {
+    /* width: 300px;
+    display: inline-block;
+    margin-right: 8px; */
+}
+
+.video-box {
+   margin-top: 12px;
+   position: relative;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns:50px 1fr;
+} 
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 40px;
+}
+.video-time {
+    background-color: black;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+}
+.vid-tm {
+    background-color: black;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+    font-family: arial;
+    font-size: 12px;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 2px;
+
+
+}

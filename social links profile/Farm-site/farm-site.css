@@ -1,0 +1,76 @@
+body {
+    background-color: rgba(10, 100, 10, 0.74);
+}
+.container {
+    display: grid;
+    grid-template-columns: 300px 300px;
+    gap: 5px;
+    justify-content: center;
+    align-content: center;
+    line-height:;
+    padding-top: 40px;
+    
+    
+
+
+}
+.farm-stand {
+    width: 300px;
+}
+.farm-background {
+    width: 250px;
+    height: 500px;
+    border: none;
+}
+.farm-ui {
+    width: 300px;
+    vertical-align: top;
+}
+.farm-ui h1 {
+
+}
+.farm-ui p {
+    color: white;
+    font-size: 17px;
+    font-family: Arial, sans-serif;
+}
+.btn {
+    display: flex;
+    gap: 24px;
+}
+.order-btn {
+    background-color: rgb(12, 252, 12);
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid rgb(12, 252, 12);
+    border-radius: 8px;
+    transition: all 0.15s ease-in-out;
+}
+.order-btn:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+.order-btn:active {
+    transform: translateY(1px);
+    opacity: 0.5;
+}
+.order-link {
+    text-decoration: none;
+    color: white;
+}
+.learn-btn {
+    background-color: transparent;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 8px;
+    transition: all 0.15s ease-in-out;
+}
+.learn-btn:hover {
+    transform: translateY(-2px);
+    
+}
+.learn-btn:active {
+    transform: translateY(1px);
+    background-color: rgb(12, 252, 12);
+}

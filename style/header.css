@@ -1,0 +1,122 @@
+.header {
+    height: 55px;
+    display: flex;
+    direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 55px;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(235, 235, 235);
+    z-index: 100;
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+
+}
+.hambuger {
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+.youtube-logo {
+    height: 24px;
+}
+
+.middle-section {
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+
+}
+.search-bar {
+    flex: 1;
+    width: 0;
+    height: 36px;
+    font-size: 15px;
+    padding-left: 10px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    border-radius: 2px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+}
+.search-bar::placeholder {
+    font-family: arial;
+    font-size: 16px;
+}
+.sarch {
+    height: 40px;
+    width: 66px;
+    background-color:  rgb(240, 240, 240);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    margin-left: -1px;
+    margin-right: 10px;
+}
+.sarch-icon {
+    height: 25px;
+    margin-top: 4px;
+}
+.voice {
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 4px;
+    background-color: rgb(245, 245, 245);
+}
+.voice-icon {
+    height: 24px;
+
+}
+
+.right-section {
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 24px;
+    flex-shrink: 0;
+    
+}
+.uplod {
+    height: 24px;
+}
+.app {
+    height: 24px;
+}
+.notify {
+    height: 24px;
+}
+.not-icon {
+    position: relative;
+}
+.not-number {
+    position: absolute;
+    top: -2px;
+    right: -5px;
+    background-color: rgb(202, 19, 19);
+    color: white;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 10px;
+    font-size: 11px;
+}
+.pic {
+    height: 32px;
+    border-radius: 16;
+    margin-left: 24px;
+}
